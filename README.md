@@ -4,6 +4,8 @@ Native-code solvers + a fetch wrapper for [Anubis](https://anubis.techaro.lol/)
 and [go-away](https://git.gammaspectra.live/git/go-away) anti-bot challenges,
 so protected pages can be fetched without a browser.
 
+**Browser version:** [`userscript/`](userscript/) solves the same walls (plus Cap.js, ALTCHA and Basedflare) on the GPU inside the browser.
+
 ## Usage
 
 ```sh

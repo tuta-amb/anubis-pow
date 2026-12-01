@@ -1,0 +1,10 @@
+// ==UserScript==
+// @name         GPU proof-of-work solver (Anubis, go-away, Cap, Altcha, Basedflare)
+// @namespace    https://github.com/tuta-amb/anubis-pow
+// @version      1.0.0
+// @description  Solves SHA-256 proof-of-work bot walls on the GPU (WebGPU, WebGL2 fallback). If no GPU API works, the page's own solver runs untouched.
+// @match        *://*/*
+// @run-at       document-start
+// @grant        none
+// ==/UserScript==
+

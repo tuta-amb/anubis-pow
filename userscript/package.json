@@ -1,0 +1,10 @@
+{
+  "name": "gpu-pow-userscript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/backends.mjs && node test/protocols.mjs && node test/live.mjs"
+  },
+  "devDependencies": { "puppeteer-core": "^24.0.0" }
+}

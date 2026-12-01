@@ -1,0 +1,10 @@
+bots:
+  - name: everything
+    path_regex: .*
+    action: CHALLENGE
+    challenge:
+      algorithm: fast
+      difficulty: 5
+status_codes:
+  CHALLENGE: 200
+  DENY: 403
